@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>LogRecon: IOC Triage & Log Matcher</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="app.js"></script>
+</head>
+<body class="p-4 sm:p-8">
+    <div class="max-w-6xl mx-auto">
+        <header class="text-center mb-10">
+            <h1 class="text-4xl font-extrabold text-teal-400 mb-2">LogRecon: IOC Triage & Log Matcher</h1>
+            <p class="text-gray-400 text-xl">Upload logs and threat feeds to automatically detect critical matches.</p>
+        </header>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+            <div class="lg:col-span-1 container-card p-6 rounded-xl shadow-2xl">
+                <h2 class="text-2xl font-semibold text-white mb-3 flex items-center">
+                    <span class="mr-2 text-red-500">🔻</span> Threat Feed (IOCs)
+                </h2>
+                <textarea id="threatIntelInput" rows="8" placeholder="Paste IPs here, one per line..." class="data-input w-full p-3 rounded-lg border border-gray-600 resize-none"></textarea>
+                <button id="processBtn" class="action-button w-full mt-3 px-6 py-3 bg-red-600 hover:bg-red-700 text-white font-bold rounded-lg">
+                    Process IOCs
+                </button>
+                <div id="feedStatus" class="mt-4 p-3 bg-gray-700 rounded-lg">
+                    <p class="text-sm text-gray-300">Ready to load Threat Feed.</p>
+                </div>
+            </div>
+
+            <div class="lg:col-span-2 container-card p-6 rounded-xl shadow-2xl text-left">
+                <h2 class="text-2xl font-semibold text-white mb-3 flex items-center">
+                    <span class="mr-2 text-blue-500">📄</span> Security Logs
+                </h2>
+                <textarea id="logDataInput" rows="11" placeholder="Paste logs here or upload a file..." class="data-input w-full p-3 rounded-lg border border-gray-600 resize-none mb-4"></textarea>
+                <label for="logFileInput" class="block text-sm text-gray-400 mb-2">Upload Log File (.txt or .log)</label>
+                <input type="file" id="logFileInput" accept=".txt,.log" class="text-sm text-gray-300 bg-gray-800 border border-gray-600 rounded px-3 py-2 w-full cursor-pointer mb-4" />
+                <button id="checkLogsBtn" class="action-button w-full px-6 py-3 bg-blue-600 hover:bg-blue-700 text-white font-bold rounded-lg">
+                    Run Triage
+                </button>
+            </div>
+
+            <div class="lg:col-span-3 container-card p-6 rounded-xl shadow-2xl mt-4">
+                <h2 class="text-2xl font-semibold text-white mb-4 border-b border-gray-700 pb-2">Analysis Results</h2>
+                <div id="matchResults" class="min-h-[150px] max-h-[400px] overflow-y-auto pr-2">
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
