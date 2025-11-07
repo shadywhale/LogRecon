@@ -9,23 +9,23 @@ A lightweight, responsive, performance-focused tool for ingesting threat intelli
   
 LogRecon Static Laptop View
 
-![LogRecon Static Laptop View](/LogRecon/media/logrecon-static-laptop-view.png)
+![LogRecon Static Laptop View](/media/logrecon-static-laptop-view.png)
 
 LogRecon Search Laptop View
 
-![LogRecon Search Laptop View](/LogRecon/media/logrecon-search-laptop-view.png)
+![LogRecon Search Laptop View](/media/logrecon-search-laptop-view.png)
 
 LogRecon Analysis Laptop View
 
-![LogRecon Analysis Laptop View](/LogRecon/media/logrecon-analysis-laptop-view.png)
+![LogRecon Analysis Laptop View](/media/logrecon-analysis-laptop-view.png)
 
 LogRecon Search Mobile View
 
-![LogRecon Search Mobile View](/LogRecon/media/logrecon-search-mobile-view.png)
+![LogRecon Search Mobile View](/media/logrecon-search-mobile-view.png)
 
 LogRecon Analysis Mobile View
 
-![LogRecon Analysis Mobile View](/LogRecon/media/logrecon-analysis-mobile-view.png)
+![LogRecon Analysis Mobile View](/media/logrecon-analysis-mobile-view.png)
 
 
 ## 🧰 Tech Stack
@@ -83,4 +83,8 @@ LogRecon Analysis Mobile View
 
 - [LogSentinel](https://logsentinel.netlify.app/) on Netlify
 
+- [LogSentinel](https://github.com/shadywhale/LogSentinel/) on Github
+
 - [dfir-analyzer](https://dfir-analyzer.vercel.app/) on Vercel
+
+- [dfir-analyzer](https://github.com/shadywhale/dfir-analyzer) on Github
